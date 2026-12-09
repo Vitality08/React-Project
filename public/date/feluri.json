@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "denumire": "Philadelphia roll",
+    "ingrediente": "somon, cremă de brânză",
+    "categorie": "Sushi",
+    "pret": 165,
+    "gramaj": 240,
+    "picant": false
+  },
+  {
+    "id": 2,
+    "denumire": "Spicy tuna roll",
+    "ingrediente": "ton, sos picant",
+    "categorie": "Sushi",
+    "pret": 175,
+    "gramaj": 230,
+    "picant": true,
+    "nivel": "2"
+  },
+  {
+    "id": 3,
+    "denumire": "Wok cu pui",
+    "ingrediente": "pui, legume, tăiței",
+    "categorie": "Wok",
+    "pret": 125,
+    "gramaj": 350,
+    "picant": false
+  },
+  {
+    "id": 4,
+    "denumire": "Wok thai",
+    "ingrediente": "creveți, chili",
+    "categorie": "Wok",
+    "pret": 170,
+    "gramaj": 350,
+    "picant": true,
+    "nivel": "3"
+  },
+  {
+    "id": 5,
+    "denumire": "Supă miso",
+    "ingrediente": "tofu, alge",
+    "categorie": "Supe",
+    "pret": 65,
+    "gramaj": 300,
+    "picant": false
+  },
+  {
+    "id": 6,
+    "denumire": "Tom yum",
+    "ingrediente": "creveți, lemongrass",
+    "categorie": "Supe",
+    "pret": 135,
+    "gramaj": 350,
+    "picant": true,
+    "nivel": "2"
+  }
+]

@@ -1,0 +1,510 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f6f4f7;
+  color: #1f242d;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Antet */
+.antet {
+  background-color: #6b2d5c;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 24px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.antet h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.subtitlu {
+  color: #e4d4e0;
+  font-size: 14px;
+}
+
+.caseta-vreme {
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 12px 18px;
+  text-align: right;
+  min-width: 210px;
+}
+
+.vreme-oras {
+  font-size: 12px;
+  color: #e4d4e0;
+}
+
+.vreme-valori {
+  font-size: 15px;
+  margin: 4px 0;
+}
+
+.vreme-valori strong {
+  font-size: 20px;
+}
+
+.vreme-indemn,
+.vreme-eroare {
+  font-size: 12px;
+  color: #f0dfec;
+  margin-bottom: 6px;
+}
+
+.btn-vreme {
+  background-color: #ffffff;
+  color: #4a1e3f;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+/* Bara de controale */
+.bara-controale {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.grup-butoane {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.separator {
+  width: 1px;
+  height: 24px;
+  background-color: #d6ced9;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.btn-primar {
+  background-color: #6b2d5c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.btn-primar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-eroare {
+  background-color: #ffffff;
+  color: #b91c1c;
+  border: 1.5px solid #b91c1c;
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.btn-filtru,
+.btn-sort {
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.btn-filtru.activ,
+.btn-sort.activ {
+  background-color: #6b2d5c;
+  color: #ffffff;
+  border-color: #6b2d5c;
+  font-weight: 600;
+}
+
+.eticheta-sortare {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.mesaj-succes {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.caseta-eroare {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Grila de carduri */
+.grila-goala {
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 36px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  background-color: #fafafa;
+}
+
+.grila-carduri {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card-fel {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 150px;
+}
+
+.card-fel.card-picant {
+  background-color: #f8f2f6;
+  border: 1.5px solid #6b2d5c;
+}
+
+.card-sus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.categorie {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+}
+
+.eticheta-picant {
+  background-color: #6b2d5c;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.card-fel h3 {
+  font-size: 18px;
+  margin: 6px 0 4px;
+  color: #111827;
+}
+
+.descriere {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 14px;
+}
+
+.pret {
+  font-size: 17px;
+  font-weight: 700;
+  color: #6b2d5c;
+}
+
+/* Panouri inferioare */
+.zona-panouri {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.panou {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.panou h2 {
+  font-size: 16px;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+/* Statistici */
+.grid-statistici {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.cutie-stat {
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cutie-stat span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.cutie-stat strong {
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+.top-lista {
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.text-secundar {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Calculator */
+.ecran-calc {
+  background-color: #1e222b;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 12px 16px;
+  text-align: right;
+  margin-bottom: 12px;
+}
+
+.istoric-calc {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.valoare-calc {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.valoare-calc.eroare-calc {
+  color: #f87171;
+  font-size: 16px;
+}
+
+.taste-calc {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.taste-calc button {
+  padding: 11px;
+  border-radius: 8px;
+  border: none;
+  background-color: #f3f4f6;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.taste-calc .tasta-speciala {
+  background-color: #f3e8f0;
+  color: #6b2d5c;
+}
+
+.taste-calc .tasta-op {
+  background-color: #f8eff5;
+  color: #6b2d5c;
+}
+
+.taste-calc .tasta-egal {
+  background-color: #6b2d5c;
+  color: #ffffff;
+}
+
+/* Lista notițe */
+.form-notite {
+  display: flex;
+  gap: 6px;
+}
+
+.form-notite input {
+  flex: 1;
+  padding: 7px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.form-notite select {
+  padding: 7px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.sub-input-notite {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  margin: 6px 0 10px;
+}
+
+.eroare-text {
+  color: #dc2626;
+}
+
+.contor-caractere {
+  color: #6b7280;
+}
+
+.lista-notite {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-notita {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.item-notita.urgenta {
+  background-color: #fff7ed;
+  border-left: 4px solid #ea580c;
+}
+
+.notita-stanga {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.bifa {
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #6b2d5c;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #ffffff;
+}
+
+.bifa.bifata {
+  background-color: #6b2d5c;
+}
+
+.text-taiat {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.notita-dreapta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.eticheta-urgenta {
+  background-color: #ea580c;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.btn-sterge,
+.btn-sterge-finalizate {
+  background: none;
+  border: none;
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.subsol-notite {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Jurnal */
+.lista-jurnal {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.rand-jurnal {
+  padding: 7px 4px;
+  border-bottom: 1px solid #f1f5f9;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12.5px;
+  color: #334155;
+}
+
+.rand-jurnal.jurnal-eroare {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .grila-carduri,
+  .zona-panouri {
+    grid-template-columns: 1fr;
+  }
+}
